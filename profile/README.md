@@ -1,74 +1,27 @@
-# SUB ARCTIC STUDIOS
+# Sub Arctic Studios
 
-**Independent game development studio · Worlds with depth. Systems with purpose.**
+**Worlds with depth. Systems with purpose.**
 
-*Built on curiosity. Refined through iteration.*
+We’re an independent game studio building on Roblox. We’re starting with two worlds: one where a squad can turn a battle, and one where stepping through the wrong gate might become your best run of the night.
 
----
+## WAR BLOX · Our flagship in development
 
-## The beginning of something bigger
+> Hold the line if you can. Keep the road open if you want to hold it tomorrow.
 
-Sub Arctic Studios is an independent game development studio with a long horizon and an uncompromising interest in how games work—and how they make people feel.
+Three factions fight over a world where taking ground is only half the job. A pilot gets supplies through. An engineer turns a patch of dirt into a place worth defending. A medic gets someone home with the gear they fought to earn. The people doing those jobs should matter just as much as the player up front.
 
-We're here to create worlds players can learn, explore, compete in, laugh in, and remember. Worlds where individual mechanics connect to something greater: where decisions carry weight, cooperation creates opportunity, and the unexpected becomes part of the story.
+That’s the vision for **WAR BLOX**: a multiplayer sandbox where infantry, vehicles, logistics, and player-built outposts all shape the same fight. It’s in preproduction. We’ll show the first playable pieces when they’re ready.
 
-We're at the beginning of that journey. We don't claim a catalog of finished games. We believe the work we do now—studying, documenting, experimenting, correcting, and improving—is how a lasting studio gets built.
+## Starforge: Realm Runner · Our first game in Alpha
 
-> **Consistency compounds. Research informs. Experience teaches. Every iteration moves us forward.**
+> The gate opens at Starforge Bastion. What you bring back is up to you.
 
-## Our flagship: WAR BLOX
+Leave humanity’s foothold behind and step into strange realms. Learn the terrain, follow the glow of an ore vein, and decide whether to push deeper with your squad or extract while you still can. What makes it home helps build your outpost and changes what you can take on in the next run.
 
-**WAR BLOX** is our foundational multiplayer game project, being designed for Roblox.
-
-Our vision is a large-scale, faction-based military sandbox that brings together responsive infantry combat, combined-arms vehicles, logistics, engineering, player-built forward operating bases, and a meaningful equipment economy.
-
-The ambition isn't complexity for its own sake. It's **interconnection**: a supply pilot's delivery can sustain a defense; a builder's fortification can change a battle; a medic's rescue can save a teammate's hard-earned equipment. Different playstyles should have meaningful ways to shape the same living conflict.
-
-**Current stage:** research-led preproduction, system architecture, and planning toward focused playable prototypes. Gameplay features discussed here are design goals, not claims of shipped functionality.
-
-## Beyond one world
-
-We don't intend to stay in one lane. Our creative horizon includes:
-
-| Frontier | The experiences we want to explore |
-| --- | --- |
-| **Tactical action & multiplayer** | Competitive, cooperative, and large-scale systems-driven play |
-| **Driving & exploration** | Off-road challenges, terrain, discovery, and freedom of movement |
-| **Suspense & horror** | Atmosphere, tension, surprise, and unforgettable moments |
-| **Adventure & survival** | Worlds that reward curiosity, adaptation, and persistence |
-| **Social & party games** | Accessible ideas built around laughter and shared chaos |
-| **Science fiction & strategy** | Expansive conflicts, vehicles, teamwork, and imaginative frontiers |
-
-Projects and concepts in our wider creative notebook include **Off-Road**, **Stage Fright**, **Into the Wind**, **Cinder City**, and **Space Fleet Conquest**. These are directions we're exploring—not release announcements or promises.
-
-**Different genres. One standard: make the experience worth coming back to.**
+We’re building **Starforge** around movement that feels good and worlds worth revisiting, even after you’ve outleveled them. This is where we’re putting our ideas in players’ hands first.
 
 ## How we build
 
-We believe creative ambition deserves engineering discipline. Our studio workflow is being built around six habits:
+**Build systems that work together.** A mechanic should make the game better around it, too. We test what we build, fix what gets in the player’s way, and keep the details that make a world feel like someone cared enough to put them there.
 
-| Principle | What it means in practice |
-| --- | --- |
-| **Study deeply** | Research mechanics, player behavior, technical constraints, and existing solutions before making big commitments. |
-| **Decide deliberately** | Separate observations and recommendations from decisions formally approved for the project. |
-| **Document clearly** | Maintain a navigable source of truth, stable references, revision history, and linked design rationale. |
-| **Build modularly** | Favor maintainable systems, clear ownership, reusable components, and secure multiplayer foundations. |
-| **Verify honestly** | Review changes, test what can actually be tested, and never confuse a proposal with a working feature. |
-| **Keep evolving** | Correct mistakes, revisit assumptions, improve the architecture, and carry lessons into the next project. |
-
-Our documentation, version-control, and review practices are part of the product—not an afterthought. We're developing them to scale with the studio, to support human collaborators and AI-assisted workflows, and to preserve the reasoning behind what we build.
-
-## The long game
-
-Today, we're establishing foundations. Tomorrow, we'll be refining prototypes, expanding our worlds, and learning from the people who play them.
-
-We don't believe one release defines a studio. **The goal is to build a body of work—and a way of working—that gets better with every project.**
-
-We're here to learn the craft, earn the experience, and keep building.
-
----
-
-**SUB ARCTIC STUDIOS**  
-*The beginning is not the destination.*
-
-[Follow the studio on GitHub](https://github.com/Sub-Arctic-Studios)
+We’re early, and there’s a lot left to make. If you’re here now, you’re seeing how the studio starts.
